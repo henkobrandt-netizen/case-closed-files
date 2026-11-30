@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "abec0032-80e0-4ba0-ab1b-c80e5d6c6c91",
+   "title": "How One Woman Fooled Paris for 20 Years With a Locked Safe",
+   "format": "long",
+   "publishAt": "2026-12-01T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/007-humbert/long.mp4"
+  },
+  {
+   "postId": "dd60254b-1e6b-4b06-98c2-62324ac69fcf",
+   "title": "The Locked Safe That Fooled Paris for 20 Years #shorts",
+   "format": "short",
+   "publishAt": "2026-12-02T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/007-humbert/short_a.mp4"
+  }
+ ]
+}
