@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "b9a7e9ef-cabb-4712-b9f3-fcd0152428aa",
+   "title": "The Forger Who Sold Hitler's Diaries for 9 Million Marks",
+   "format": "long",
+   "publishAt": "2026-12-03T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/008-hitler-diaries/long.mp4"
+  },
+  {
+   "postId": "e4c787c8-ad80-4e19-b1ff-75594fb57d1d",
+   "title": "The Fake Hitler Diaries With the Wrong Letter #shorts",
+   "format": "short",
+   "publishAt": "2026-12-04T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/008-hitler-diaries/short_a.mp4"
+  }
+ ]
+}
