@@ -7,7 +7,7 @@
 - [x] Vincenzo Peruggia: the man who stole the Mona Lisa (1911) (005)
 - [x] Charles Ponzi: the scheme with his name on it (006)
 - [x] Thérèse Humbert and the empty safe (007)
-- [ ] The Hitler Diaries hoax (1983)
+- [x] The Hitler Diaries hoax (1983) (008)
 - [ ] The Banco Central tunnel heist, Brazil (2005)
 - [ ] Cassie Chadwick: the fake Carnegie daughter
 - [ ] Ferdinand Demara: the Great Impostor

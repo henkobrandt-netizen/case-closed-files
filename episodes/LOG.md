@@ -9,6 +9,7 @@
 | 005 | How One Man Stole the Mona Lisa With a Plumber's Help (Peruggia, 1911) | 8:19 | 2026-11-25 | drafts (awaiting owner's yes via JARVIS): long Thu 26 Nov 17:00 SAST (YT); one standalone Short (87 s) Fri 27 Nov 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 006 | How Charles Ponzi Turned a 5-Cent Coupon Into $15 Million (Boston 1919-1920) | 8:26 | 2026-11-27 | drafts (awaiting owner's yes via JARVIS): long Sat 28 Nov 17:00 SAST (YT); one standalone Short (89 s) Sun 29 Nov 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 007 | How One Woman Fooled Paris for 20 Years With a Locked Safe (Thérèse Humbert, 1879-1903) | 8:46 | 2026-11-30 | drafts (awaiting owner's yes via JARVIS): long Tue 1 Dec 17:00 SAST (YT); one standalone Short (74 s) Wed 2 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
+| 008 | The Forger Who Sold Hitler's Diaries for 9 Million Marks (Konrad Kujau, Stern, 1983) | 9:02 | 2026-12-02 | drafts (awaiting owner's yes via JARVIS): long Thu 3 Dec 17:00 SAST (YT); one standalone Short (71 s) Fri 4 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 
 Channel: YouTube @CaseClosedFilesTV (UCwu-WpflQQiUYFDwYOQxMug). Instagram: caseclosed.files.
 
