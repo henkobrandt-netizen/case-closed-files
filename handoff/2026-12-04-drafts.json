@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "b0bbfebb-e8f6-4ac3-bb49-dbfe4227c2f3",
+   "title": "How a Fake Grass Shop Robbed a Bank of $70 Million",
+   "format": "long",
+   "publishAt": "2026-12-06T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/009-banco-central/long.mp4"
+  },
+  {
+   "postId": "4b08b402-bbc5-48e3-b4d8-e44d7503e445",
+   "title": "The Bank Robbers Who Sold Fake Grass #shorts",
+   "format": "short",
+   "publishAt": "2026-12-07T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/009-banco-central/short_a.mp4"
+  }
+ ]
+}
