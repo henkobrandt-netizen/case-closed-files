@@ -10,6 +10,7 @@
 | 006 | How Charles Ponzi Turned a 5-Cent Coupon Into $15 Million (Boston 1919-1920) | 8:26 | 2026-11-27 | drafts (awaiting owner's yes via JARVIS): long Sat 28 Nov 17:00 SAST (YT); one standalone Short (89 s) Sun 29 Nov 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 007 | How One Woman Fooled Paris for 20 Years With a Locked Safe (Thérèse Humbert, 1879-1903) | 8:46 | 2026-11-30 | drafts (awaiting owner's yes via JARVIS): long Tue 1 Dec 17:00 SAST (YT); one standalone Short (74 s) Wed 2 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 008 | The Forger Who Sold Hitler's Diaries for 9 Million Marks (Konrad Kujau, Stern, 1983) | 9:02 | 2026-12-02 | drafts (awaiting owner's yes via JARVIS): long Thu 3 Dec 17:00 SAST (YT); one standalone Short (71 s) Fri 4 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
+| 009 | How a Fake Grass Shop Robbed a Bank of $70 Million (Banco Central, Fortaleza, 2005) | 8:21 | 2026-12-04 | drafts (awaiting owner's yes via JARVIS): long Sun 6 Dec 17:00 SAST (YT); one standalone Short (77 s) Mon 7 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 
 Channel: YouTube @CaseClosedFilesTV (UCwu-WpflQQiUYFDwYOQxMug). Instagram: caseclosed.files.
 

@@ -8,7 +8,7 @@
 - [x] Charles Ponzi: the scheme with his name on it (006)
 - [x] Thérèse Humbert and the empty safe (007)
 - [x] The Hitler Diaries hoax (1983) (008)
-- [ ] The Banco Central tunnel heist, Brazil (2005)
+- [x] The Banco Central tunnel heist, Brazil (2005) (009)
 - [ ] Cassie Chadwick: the fake Carnegie daughter
 - [ ] Ferdinand Demara: the Great Impostor
 - [ ] The Isabella Stewart Gardner Museum heist (unsolved)
