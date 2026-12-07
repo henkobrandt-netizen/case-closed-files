@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "5496da14-26e4-4645-96be-27eff013f2bf",
+   "title": "How One Woman Borrowed Millions With a Sealed Envelope",
+   "format": "long",
+   "publishAt": "2026-12-08T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/010-chadwick/long.mp4"
+  },
+  {
+   "postId": "b4402060-a3de-4f26-ba8d-5c20bd306b47",
+   "title": "The Woman Who Said She Was Carnegie's Daughter #shorts",
+   "format": "short",
+   "publishAt": "2026-12-09T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/010-chadwick/short_a.mp4"
+  }
+ ]
+}
