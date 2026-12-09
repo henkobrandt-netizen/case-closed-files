@@ -12,6 +12,7 @@
 | 008 | The Forger Who Sold Hitler's Diaries for 9 Million Marks (Konrad Kujau, Stern, 1983) | 9:02 | 2026-12-02 | drafts (awaiting owner's yes via JARVIS): long Thu 3 Dec 17:00 SAST (YT); one standalone Short (71 s) Fri 4 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 009 | How a Fake Grass Shop Robbed a Bank of $70 Million (Banco Central, Fortaleza, 2005) | 8:21 | 2026-12-04 | drafts (awaiting owner's yes via JARVIS): long Sun 6 Dec 17:00 SAST (YT); one standalone Short (77 s) Mon 7 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 010 | How One Woman Borrowed Millions With a Sealed Envelope (Cassie Chadwick, 1902-1907) | 8:11 | 2026-12-07 | drafts (awaiting owner's yes via JARVIS): long Tue 8 Dec 17:00 SAST (YT); one standalone Short (90 s) Wed 9 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
+| 011 | How One Man Became a War Surgeon With a Borrowed Name (Ferdinand Demara, the Great Impostor, 1951) | 8:41 | 2026-12-09 | drafts (awaiting owner's yes via JARVIS): long Thu 10 Dec 17:00 SAST (YT); one standalone Short (88 s) Fri 11 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 
 Channel: YouTube @CaseClosedFilesTV (UCwu-WpflQQiUYFDwYOQxMug). Instagram: caseclosed.files.
 

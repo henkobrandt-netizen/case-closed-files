@@ -10,7 +10,7 @@
 - [x] The Hitler Diaries hoax (1983) (008)
 - [x] The Banco Central tunnel heist, Brazil (2005) (009)
 - [x] Cassie Chadwick: the fake Carnegie daughter (010)
-- [ ] Ferdinand Demara: the Great Impostor
+- [x] Ferdinand Demara: the Great Impostor (011)
 - [ ] The Isabella Stewart Gardner Museum heist (unsolved)
 - [ ] George C. Parker: the man who "sold" the Brooklyn Bridge
 - [ ] The Knightsbridge Security Deposit robbery (1987)
