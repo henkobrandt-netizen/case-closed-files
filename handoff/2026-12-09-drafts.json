@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "c4b82dc1-fc19-4be0-9739-ca4b7e64e7ae",
+   "title": "How One Man Became a War Surgeon With a Borrowed Name",
+   "format": "long",
+   "publishAt": "2026-12-10T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/011-demara/long.mp4"
+  },
+  {
+   "postId": "760d6d93-01bc-4628-9e24-98e4852ea451",
+   "title": "The Fake Doctor Who Operated on a Warship #shorts",
+   "format": "short",
+   "publishAt": "2026-12-11T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/011-demara/short_a.mp4"
+  }
+ ]
+}
