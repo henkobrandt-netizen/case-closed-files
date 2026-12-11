@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "5b1ba461-c1e9-4b42-9e8a-9fcdae21812b",
+   "title": "How Two Fake Cops Stole $500 Million in 81 Minutes",
+   "format": "long",
+   "publishAt": "2026-12-12T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/012-gardner/long.mp4"
+  },
+  {
+   "postId": "8e11de35-009a-4939-b852-de922507de65",
+   "title": "Two Fake Cops, 81 Minutes, $500 Million in Art #shorts",
+   "format": "short",
+   "publishAt": "2026-12-13T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/012-gardner/short_a.mp4"
+  }
+ ]
+}
