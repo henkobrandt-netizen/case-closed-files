@@ -1,0 +1,117 @@
+# Case Closed Files 012: the Isabella Stewart Gardner Museum theft (Boston, 18 March 1990)
+LONG = [
+ ("cold", [
+  "Boston. One twenty-four in the morning, on the eighteenth of March, nineteen ninety. Saint Patrick's night is ending, and the streets are full of people heading home.",
+  "Inside a quiet museum, a twenty-three-year-old night guard sits at the security desk. Then the buzzer at the side door goes.",
+  "Outside stand two men in police uniforms and caps. We're here about the disturbance, one of them says.",
+  "The rule is simple. At night, nobody comes in. Not for anyone. But these are the police. So the guard presses the button, and the door unlocks.",
+  "He has just let in the two men behind the biggest art theft in history. So who were they? And why has nobody ever been charged?",
+ ]),
+ ("title", [""]),
+ ("isabella", [
+  "To understand what they took, we have to meet the woman who built the place.",
+  "Isabella Stewart Gardner spent her life collecting art. Rembrandt. Vermeer. Titian. Degas. She filled a museum in Boston with it, room by room, exactly the way she wanted.",
+  "She died there in nineteen twenty-four. And in her will, she left one strict rule.",
+  "Nothing in the museum could ever change. Nothing moved. Nothing added. Nothing sold.",
+  "If anyone broke that rule, the whole collection was to be sold at auction in Paris, and the money given to Harvard.",
+  "Remember that rule. Because sixty-six years later, it would leave the museum with a very strange problem.",
+ ]),
+ ("night", [
+  "By nineteen ninety, the Gardner held some of the most valuable paintings on earth. At night, two guards watched over all of it.",
+  "And by one account, the museum had been warned. Nine years earlier, the FBI had heard of a gang planning to rob it, using men dressed as police.",
+  "Now it is Saint Patrick's weekend. Across the city, the police are spread thin.",
+  "Back at the side door, the two officers step inside. They ask the guard to come out from behind his desk. He does.",
+  "He calls his partner, a twenty-five-year-old guard. In less than a minute, the partner arrives. And then the officers take out handcuffs.",
+  "Both guards are led down to the basement. They are wrapped in duct tape and handcuffed, one to a sink, one to a workbench, forty yards apart.",
+  "Upstairs, the thieves have the whole museum to themselves. And before the night is over, they will take something nobody has ever been able to explain.",
+ ]),
+ ("dutch", [
+  "They head straight upstairs, to the Dutch Room. Motion detectors record every step they take.",
+  "On the wall hangs Rembrandt's Christ in the Storm on the Sea of Galilee. A tiny boat in a huge wave. It is the only seascape he ever painted.",
+  "They do not lift it down gently. They cut it out of its frame with a blade. Then they do the same to another Rembrandt, A Lady and Gentleman in Black. Its frame is left on the floor.",
+  "Next, Vermeer's The Concert. There are only about thirty-six known Vermeers in the world. This one is lifted out of its frame, and carried off.",
+  "Then a landscape by Govaert Flinck. A Chinese bronze beaker, more than three thousand years old. And a tiny Rembrandt self-portrait, smaller than a playing card.",
+  "They even take down a large Rembrandt self-portrait, a painted one. Then they leave it behind, leaning against a cabinet.",
+ ]),
+ ("trick", [
+  "Here is how the heist actually worked, step by step.",
+  "Step one. The uniforms. Nobody says no to the police. The guard broke the rule because he believed he was obeying the law.",
+  "Step two. The night. Saint Patrick's weekend. A busy city, and police with plenty of other things to do.",
+  "Step three. The guards. With both of them taped up in the basement, nobody inside could call for help.",
+  "Step four. The evidence. They took the tapes from the security cameras. They took the printout from the motion detectors.",
+  "Step five. Time. They did not hurry. In all, they stayed eighty-one minutes, and made two trips out to their car.",
+  "But along the way, they made choices nobody has ever understood.",
+ ]),
+ ("eagle", [
+  "Down the hall, in a narrow room called the Short Gallery, they take five small works on paper by Edgar Degas.",
+  "And then comes the thing that has puzzled investigators for more than thirty years.",
+  "In the gallery stands a flag from Napoleon's Imperial Guard. On top of its pole sits a small gilded bronze eagle, about ten inches tall.",
+  "They leave the flag. They take the eagle. One guess is that its gilding looked like gold to them.",
+  "Yet they walk past Titian's Europa, perhaps the most valuable painting in the building. They walk past two Raphaels. They leave them all.",
+  "Today, the museum offers a hundred thousand dollars for the eagle alone.",
+ ]),
+ ("blue", [
+  "One more painting goes. Downstairs, in the Blue Room, Manet's Chez Tortoni. A small picture of a man in a top hat, in a Paris cafe.",
+  "Its frame is left behind. And an empty frame is left on the security director's chair.",
+  "But there was a problem. In the Blue Room, the motion detectors recorded only one person that night.",
+  "Not the thieves. The guard who had opened the door.",
+  "He was never charged. He always denied any part in the theft. The FBI watched his money for decades, and found nothing suspicious. He died in twenty twenty-four. His lawyer said he opened the door because he believed the police had told him to.",
+  "At a quarter to three, the two policemen walk out for the last time. The guards stay in the basement, taped and cuffed, until the real police arrive. At a quarter past eight.",
+ ]),
+ ("reward", [
+  "Thirteen works, gone. Three Rembrandts. A Vermeer. A Manet. Five Degas. A Flinck. An ancient beaker. And an eagle. Worth about five hundred million dollars at the time. By most counts, the biggest art theft in history.",
+  "Days later, the museum offered a reward of one million dollars. Nobody came forward with the art.",
+  "In nineteen ninety-seven, the reward rose to five million. In twenty seventeen, it doubled to ten million dollars.",
+  "Meanwhile, the clock ran out. In nineteen ninety-five, the time limit to charge anyone with the theft itself expired. Prosecutors even offered immunity to anyone who simply gave the art back.",
+  "In nineteen ninety-nine, the FBI arrested a Boston crime figure in a sting, over a planned armoured car robbery. By his lawyer's account, agents hoped to use it to get the paintings back. It did not work.",
+  "Still, nothing came back. Not one painting.",
+ ]),
+ ("fbi", [
+  "Then, in twenty thirteen, on the anniversary of the theft, the FBI made an announcement.",
+  "With a high degree of confidence, it said, it knew who did it. Members of a criminal organization, based in the mid-Atlantic states and New England.",
+  "The art, it believed, had moved through Connecticut, and on to the Philadelphia area, where someone had tried to sell it. Then the trail went cold.",
+  "Two years later, the FBI said it believed both thieves were dead. Several people with links to the case had died violently in the years after the theft.",
+  "Nobody has ever been charged. Not one of the thirteen works has come home.",
+  "Today, investigators say the art could be worth close to a billion dollars. They have no credible sign it was destroyed. One former agent says there have been credible sightings of the Rembrandt seascape.",
+  "The museum's own security director has worked the case for more than twenty years. He does not believe it is unsolvable. At this point, he says, it is a search for the location of the art.",
+ ]),
+ ("end", [
+  "And that brings us back to Isabella Stewart Gardner's rule. Nothing in her museum could change.",
+  "So the museum could not simply fill the gaps with other paintings. Instead, it did something unusual.",
+  "It hung the empty frames back on the walls.",
+  "They are still there. In the Dutch Room, gold frames with nothing inside them but the old wallpaper. The museum says it keeps them there because it still believes the art will come home. Its line for tips is still open, and it promises to keep callers' names secret.",
+  "Isabella Stewart Gardner wanted her museum never to change. In a way, it hasn't. The gaps have become part of it.",
+  "It all began with a buzzer at one twenty-four in the morning, and a guard who pressed a button. Somewhere out there, a tiny boat is still caught in Rembrandt's storm.",
+  "The reward is still ten million dollars. And the frames are still waiting.",
+ ]),
+ ("outro", [""]),
+]
+
+LONG_D_ = dict(LONG)
+
+# ONE standalone Short, 60-100 s: hook -> the trick -> the payoff, all inside the Short. Never parts.
+SHORTS = {
+ "a": [
+  ("hook_a", [("At one twenty-four in the morning, two policemen buzzed at a Boston museum's door. Eighty-one minutes later, half a billion dollars of art was gone.", "1:24 AM.|Two policemen|at a museum door.|81 minutes later...")]),
+  ("cold", ["Boston, March nineteen ninety. Saint Patrick's night is ending.",
+   "Inside the Isabella Stewart Gardner Museum, a young night guard hears the buzzer at the side door.",
+   "Outside stand two men in police uniforms. We're here about the disturbance, one of them says.",
+   "At night, nobody comes in. That is the rule. But these are the police. So he lets them in.",
+   "He has just opened the door to the biggest art theft in history."]),
+  ("dutch", ["Minutes later, both guards are taped up in the basement. The fake policemen head upstairs, to the Dutch Room.",
+   "There hangs Rembrandt's only seascape. A tiny boat in a huge wave.",
+   "They cut it out of its frame with a blade. Then another Rembrandt.",
+   "Then a Vermeer. One of only about thirty-six in the world.",
+   "Then a landscape, a bronze beaker three thousand years old, and a tiny Rembrandt etching.",
+   "One more Rembrandt they take down, and simply leave behind."]),
+  ("eagle", ["Down the hall, five drawings by Degas.",
+   "And then, the strangest choice of all.",
+   "A flag from Napoleon's Imperial Guard, with a small bronze eagle on top.",
+   "They leave the flag. They take the eagle.",
+   "Yet they walk right past a Titian, perhaps the most valuable painting in the building.",
+   "Today, there is a hundred thousand dollar reward for the eagle alone."]),
+  ("cta_a", [("Nobody has ever been charged. The empty frames still hang. The full case is on the channel.", "Nobody charged.|The empty frames still hang.|Full case on the channel.")]),
+ ],
+}
+
+PHONEME_FIX = [("mˈænɪt", "mænˈeɪ"), ("ɹˌɑːfaɪˈɛlz", "ɹˈæfiəlz"), ("ˌɪseɪbˈɛlə", "ˌɪzəbˈɛlə"), ("ɡˈɑːvɛɹt", "ɡˈoʊvɑːɹt"), ("jʊɹɹˈoʊpə", "jʊɹˈoʊpə")]
