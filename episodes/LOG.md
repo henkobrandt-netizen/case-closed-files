@@ -14,6 +14,7 @@
 | 010 | How One Woman Borrowed Millions With a Sealed Envelope (Cassie Chadwick, 1902-1907) | 8:11 | 2026-12-07 | drafts (awaiting owner's yes via JARVIS): long Tue 8 Dec 17:00 SAST (YT); one standalone Short (90 s) Wed 9 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 011 | How One Man Became a War Surgeon With a Borrowed Name (Ferdinand Demara, the Great Impostor, 1951) | 8:41 | 2026-12-09 | drafts (awaiting owner's yes via JARVIS): long Thu 10 Dec 17:00 SAST (YT); one standalone Short (88 s) Fri 11 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 012 | How Two Fake Cops Stole $500 Million in 81 Minutes (Isabella Stewart Gardner Museum heist, Boston 1990) | 8:09 | 2026-12-11 | drafts (awaiting owner's yes via JARVIS): long Sat 12 Dec 17:00 SAST (YT); one standalone Short (87 s) Sun 13 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
+| 013 | The Con Man Who Sold the Brooklyn Bridge Over and Over (George C. Parker, New York, c. 1885-1928) | 8:22 | 2026-12-14 | drafts (awaiting owner's yes via JARVIS): long Tue 15 Dec 17:00 SAST (YT); one standalone Short (89 s) Wed 16 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 
 Channel: YouTube @CaseClosedFilesTV (UCwu-WpflQQiUYFDwYOQxMug). Instagram: caseclosed.files.
 

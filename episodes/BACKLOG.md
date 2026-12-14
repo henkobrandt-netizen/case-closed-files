@@ -12,6 +12,6 @@
 - [x] Cassie Chadwick: the fake Carnegie daughter (010)
 - [x] Ferdinand Demara: the Great Impostor (011)
 - [x] The Isabella Stewart Gardner Museum heist (unsolved) (012)
-- [ ] George C. Parker: the man who "sold" the Brooklyn Bridge
+- [x] George C. Parker: the man who "sold" the Brooklyn Bridge (013)
 - [ ] The Knightsbridge Security Deposit robbery (1987)
 - [ ] Frank Abagnale: the con man whose biggest con was his own story
