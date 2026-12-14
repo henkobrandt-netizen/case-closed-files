@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "bbdafd06-c478-4530-ab36-67bc6133225b",
+   "title": "The Con Man Who Sold the Brooklyn Bridge Over and Over",
+   "format": "long",
+   "publishAt": "2026-12-15T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/013-brooklyn-bridge/long.mp4"
+  },
+  {
+   "postId": "32daee50-d5e8-458d-947f-7afa52919a8c",
+   "title": "How Do You Sell a Bridge You Don't Own? #shorts",
+   "format": "short",
+   "publishAt": "2026-12-16T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/013-brooklyn-bridge/short_a.mp4"
+  }
+ ]
+}
