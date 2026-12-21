@@ -13,5 +13,5 @@
 - [x] Ferdinand Demara: the Great Impostor (011)
 - [x] The Isabella Stewart Gardner Museum heist (unsolved) (012)
 - [x] George C. Parker: the man who "sold" the Brooklyn Bridge (013)
-- [ ] The Knightsbridge Security Deposit robbery (1987)
+- [x] The Knightsbridge Security Deposit robbery (1987) (014)
 - [ ] Frank Abagnale: the con man whose biggest con was his own story
