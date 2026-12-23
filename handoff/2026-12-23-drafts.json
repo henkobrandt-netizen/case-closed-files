@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "74615a95-c77f-46ee-891d-3de8730c2b79",
+   "title": "How One Prison Card Exposed Catch Me If You Can",
+   "format": "long",
+   "publishAt": "2026-12-24T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/015-abagnale/long.mp4"
+  },
+  {
+   "postId": "a634a03d-12af-49c9-ac6d-2af7e6ee8400",
+   "title": "Was Catch Me If You Can a True Story? #shorts",
+   "format": "short",
+   "publishAt": "2026-12-25T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/015-abagnale/short_a.mp4"
+  }
+ ]
+}
