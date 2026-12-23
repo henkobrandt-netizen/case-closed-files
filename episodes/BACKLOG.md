@@ -14,4 +14,10 @@
 - [x] The Isabella Stewart Gardner Museum heist (unsolved) (012)
 - [x] George C. Parker: the man who "sold" the Brooklyn Bridge (013)
 - [x] The Knightsbridge Security Deposit robbery (1987) (014)
-- [ ] Frank Abagnale: the con man whose biggest con was his own story
+- [x] Frank Abagnale: the con man whose biggest con was his own story (015)
+- [ ] Alves dos Reis: the man who printed his own real banknotes (Portugal, 1925)
+- [ ] The Great Diamond Hoax of 1872: the salted diamond field that fooled San Francisco's bankers
+- [ ] Oscar Hartzell and the Drake estate swindle (1919-1933)
+- [ ] The Cardiff Giant (1869): the stone man dug up in a New York farm
+- [ ] The Salad Oil Swindle (1963): Tino De Angelis and the tanks of seawater
+- [ ] Elmyr de Hory: the art forger who painted like everyone

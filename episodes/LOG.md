@@ -16,6 +16,7 @@
 | 012 | How Two Fake Cops Stole $500 Million in 81 Minutes (Isabella Stewart Gardner Museum heist, Boston 1990) | 8:09 | 2026-12-11 | drafts (awaiting owner's yes via JARVIS): long Sat 12 Dec 17:00 SAST (YT); one standalone Short (87 s) Sun 13 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 013 | The Con Man Who Sold the Brooklyn Bridge Over and Over (George C. Parker, New York, c. 1885-1928) | 8:22 | 2026-12-14 | drafts (awaiting owner's yes via JARVIS): long Tue 15 Dec 17:00 SAST (YT); one standalone Short (89 s) Wed 16 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 014 | The £60 Million Heist Undone by One Fingerprint (Knightsbridge Safe Deposit Centre robbery, London 1987) | 8:16 | 2026-12-21 | drafts (awaiting owner's yes via JARVIS): long Tue 22 Dec 17:00 SAST (YT); one standalone Short (77 s) Wed 23 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
+| 015 | How One Prison Card Exposed Catch Me If You Can (Frank Abagnale; Great Meadow record 1965-1968) | 8:30 | 2026-12-23 | drafts (awaiting owner's yes via JARVIS): long Thu 24 Dec 17:00 SAST (YT); one standalone Short (66 s) Fri 25 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 
 Channel: YouTube @CaseClosedFilesTV (UCwu-WpflQQiUYFDwYOQxMug). Instagram: caseclosed.files.
 
