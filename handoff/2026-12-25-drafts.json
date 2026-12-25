@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "dbe9487f-6724-4ff3-a079-9cdf8d5e64b7",
+   "title": "How One Man Got Real Money Printed With a Fake Contract",
+   "format": "long",
+   "publishAt": "2026-12-26T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/016-alves-reis/long.mp4"
+  },
+  {
+   "postId": "e3332b8f-7eac-4af3-85c2-c7c95decab82",
+   "title": "He Never Forged a Note. He Had Real Ones Printed #shorts",
+   "format": "short",
+   "publishAt": "2026-12-27T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/016-alves-reis/short_a.mp4"
+  }
+ ]
+}
