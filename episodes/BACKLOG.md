@@ -16,7 +16,7 @@
 - [x] The Knightsbridge Security Deposit robbery (1987) (014)
 - [x] Frank Abagnale: the con man whose biggest con was his own story (015)
 - [x] Alves dos Reis: the man who printed his own real banknotes (Portugal, 1925) (016)
-- [ ] The Great Diamond Hoax of 1872: the salted diamond field that fooled San Francisco's bankers
+- [x] The Great Diamond Hoax of 1872: the salted diamond field that fooled San Francisco's bankers (017)
 - [ ] Oscar Hartzell and the Drake estate swindle (1919-1933)
 - [ ] The Cardiff Giant (1869): the stone man dug up in a New York farm
 - [ ] The Salad Oil Swindle (1963): Tino De Angelis and the tanks of seawater
