@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "fe25179d-588d-4825-9340-8c93db1ecb73",
+   "title": "How Two Cousins Fooled Tiffany With a Fake Diamond Mine",
+   "format": "long",
+   "publishAt": "2026-12-29T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/017-diamond-hoax/long.mp4"
+  },
+  {
+   "postId": "b88eda96-1c2b-4e92-9152-350c91449e44",
+   "title": "They Planted Every Diamond in This Mine #shorts",
+   "format": "short",
+   "publishAt": "2026-12-30T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/017-diamond-hoax/short_a.mp4"
+  }
+ ]
+}
