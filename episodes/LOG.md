@@ -19,6 +19,7 @@
 | 015 | How One Prison Card Exposed Catch Me If You Can (Frank Abagnale; Great Meadow record 1965-1968) | 8:30 | 2026-12-23 | drafts (awaiting owner's yes via JARVIS): long Thu 24 Dec 17:00 SAST (YT); one standalone Short (66 s) Fri 25 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 016 | How One Man Got Real Money Printed With a Fake Contract (Alves Reis, Portuguese Bank Note Crisis, 1924-1925) | 8:48 | 2026-12-25 | drafts (awaiting owner's yes via JARVIS): long Sat 26 Dec 17:00 SAST (YT); one standalone Short (88 s) Sun 27 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
 | 017 | How Two Cousins Fooled Tiffany With a Fake Diamond Mine (the Great Diamond Hoax, Arnold and Slack, 1870-1872) | 8:23 | 2026-12-28 | drafts (awaiting owner's yes via JARVIS): long Tue 29 Dec 17:00 SAST (YT); one standalone Short (94 s) Wed 30 Dec 17:00 SAST (YT + IG). No title scoring (free plan) |
+| 018 | How One Farmer Sold a Fortune That Didn't Exist (Oscar Hartzell and the Sir Francis Drake estate swindle, Iowa / London / Chicago, 1915-1936) | 8:27 | 2026-12-30 | drafts (awaiting owner's yes via JARVIS): long Thu 31 Dec 17:00 SAST (YT); one standalone Short (79 s) Fri 1 Jan 17:00 SAST (YT + IG). No title scoring (free plan) |
 
 Channel: YouTube @CaseClosedFilesTV (UCwu-WpflQQiUYFDwYOQxMug). Instagram: caseclosed.files.
 
