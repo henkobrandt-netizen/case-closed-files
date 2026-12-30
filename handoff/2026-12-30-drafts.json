@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "2938a15e-eed8-422e-bce2-777c08834df2",
+   "title": "How One Farmer Sold a Fortune That Didn't Exist",
+   "format": "long",
+   "publishAt": "2026-12-31T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/018-drake-estate/long.mp4"
+  },
+  {
+   "postId": "d6e7dd72-4ecf-4dda-ba11-f06199f44f7b",
+   "title": "70,000 People Paid for a Fortune That Didn't Exist #shorts",
+   "format": "short",
+   "publishAt": "2027-01-01T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/018-drake-estate/short_a.mp4"
+  }
+ ]
+}
