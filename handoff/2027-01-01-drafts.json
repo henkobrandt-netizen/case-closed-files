@@ -1,0 +1,25 @@
+{
+ "youtube": [
+  {
+   "postId": "c62778f3-b1b6-474f-873f-f0b03403cf53",
+   "title": "How a Cigar Maker Fooled America With a Stone Giant",
+   "format": "long",
+   "publishAt": "2027-01-02T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/019-cardiff-giant/long.mp4"
+  },
+  {
+   "postId": "ae327d21-7a61-408f-9f57-4e68b238eb95",
+   "title": "They Dug Up a 10-Foot Stone Man. It Was Fake. #shorts",
+   "format": "short",
+   "publishAt": "2027-01-03T17:00:00+02:00",
+   "platforms": [
+    "YOUTUBE",
+    "INSTAGRAM"
+   ],
+   "video_url": "https://raw.githubusercontent.com/henkobrandt-netizen/case-closed-files/main/media/019-cardiff-giant/short_a.mp4"
+  }
+ ]
+}
