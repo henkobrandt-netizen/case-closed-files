@@ -18,6 +18,6 @@
 - [x] Alves dos Reis: the man who printed his own real banknotes (Portugal, 1925) (016)
 - [x] The Great Diamond Hoax of 1872: the salted diamond field that fooled San Francisco's bankers (017)
 - [x] Oscar Hartzell and the Drake estate swindle (1919-1933) (018)
-- [ ] The Cardiff Giant (1869): the stone man dug up in a New York farm
+- [x] The Cardiff Giant (1869): the stone man dug up in a New York farm (019)
 - [ ] The Salad Oil Swindle (1963): Tino De Angelis and the tanks of seawater
 - [ ] Elmyr de Hory: the art forger who painted like everyone
